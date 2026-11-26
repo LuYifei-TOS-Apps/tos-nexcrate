@@ -1,0 +1,26 @@
+{
+  "id": "nexcrate",
+  "recipe": "nexcrate-v1",
+  "version": "1.10.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-nexcrate#readme",
+  "official": "https://github.com/DerKezorm/nexcrate",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "NexCrate",
+      "auth": "DerKezorm and contributors",
+      "descript": "Organize personal movies, series and music from a dedicated NAS media directory.",
+      "important": "Use TCP port 19161 on a trusted network. Create the first operator account before sharing access.",
+      "release_note": "Initial TOS package for NexCrate 1.10.1."
+    },
+    "zh-cn": {
+      "name": "NexCrate",
+      "auth": "DerKezorm 及贡献者",
+      "descript": "管理 NAS 上专用媒体目录中的个人电影、剧集和音乐。",
+      "important": "请在可信网络使用 19161 端口，开放访问前先创建账号。",
+      "release_note": "NexCrate 1.10.1 的首个 TOS 安装包。"
+    }
+  }
+}
